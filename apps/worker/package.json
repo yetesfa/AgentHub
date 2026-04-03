@@ -17,7 +17,8 @@
     "ioredis": "^5.4.2",
     "minimatch": "^10.0.0",
     "cron-parser": "^4.9.0",
-    "diff": "^7.0.0"
+    "diff": "^7.0.0",
+    "@tavily/core": "^0.6.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.5",
